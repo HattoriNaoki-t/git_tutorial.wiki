@@ -8,4 +8,4 @@ Welcome to the git_study wiki!
 
 その他に実際に作るゲームとしては下記URLのリポジトリを参照
 
-sekaizyu/Slither.io
+https://github.com/sekaizyu/Slither.io
