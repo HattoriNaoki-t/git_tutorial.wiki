@@ -1,6 +1,6 @@
 Welcome to the git_study wiki!
 
-#概念
+# 概念
 
 githubの研究をするのにあたって
 
@@ -8,6 +8,6 @@ githubの研究をするのにあたって
 
 そのことにより学習と作成を同時に行える。
 
-##その他gitを使ってゲームを制作するのでそのリポジトリのwikiのURL
+## その他gitを使ってゲームを制作するのでそのリポジトリのwikiのURL
 
 https://github.com/sekaizyu/Slither.io/wiki
