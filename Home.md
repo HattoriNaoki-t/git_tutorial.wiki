@@ -9,5 +9,6 @@ githubの研究をするのにあたって
 そのことにより学習と作成を同時に行える。
 
 ## その他gitを使ってゲームを制作する
-## そのリポジトリのwikiのURL
+そのリポジトリのwikiのURL
+
 https://github.com/sekaizyu/Slither.io/wiki
