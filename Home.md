@@ -10,7 +10,7 @@ githubの研究をするのにあたって
 
 # 使用するソフト
 1.Unity
-3.Github Desktop
+2.Github Desktop
 ## その他gitを使ってゲームを制作する
 　　　　　　　wikiのURL
 
