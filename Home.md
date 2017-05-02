@@ -9,8 +9,8 @@ githubの研究をするのにあたって
 そのことにより学習と作成を同時に行える。
 
 # 使用するソフト
-1.Unity
-2.Github Desktop
+1. Unity
+2. GithubDesktop
 ## その他gitを使ってゲームを制作する
 　　　　　　　wikiのURL
 
