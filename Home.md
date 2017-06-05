@@ -16,5 +16,3 @@ githubの研究をするのにあたって
 
 https://github.com/sekaizyu/Slither.io/wiki
 
-わあい
-チーム制作のことあんまり考えてなかったわ
