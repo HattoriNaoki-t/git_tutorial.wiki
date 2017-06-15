@@ -11,8 +11,5 @@ githubの研究をするのにあたって
 # 使用するソフト
 1. Unity
 2. GithubDesktop
-## その他gitを使ってゲームを制作する
-　　　　　　　wikiのURL
 
-https://github.com/sekaizyu/Slither.io/wiki
 
